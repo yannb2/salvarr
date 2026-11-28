@@ -56,7 +56,7 @@ public static partial class ToolCatalog
             Command = MediaProbe.FfprobeExecutable, VersionArguments = ["-version"],
             VersionPattern = FfprobeVersion(),
             Upstream = UpstreamKind.GitHubAssets,
-            UpstreamSource = "BtbN/FFmpeg-Builds", UpstreamTag = "latest",
+            UpstreamSource = "FFmpeg-Builds/FFmpeg-Builds", UpstreamTag = "latest",
             UpstreamPattern = BtbNBranch(),
             ReleaseNotes = "https://ffmpeg.org/download.html#releases"
         },

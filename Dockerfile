@@ -1,7 +1,7 @@
 # Salvarr: build the app, then run it on the ASP.NET image with ffprobe, mediainfo and dovi_tool,
 # each at a pinned version. The weekly "Tool updates" workflow bumps these ARG lines in a pull
 # request; nothing updates on its own. The Tools page shows the pins next to the newest versions.
-ARG FFMPEG_VERSION=9.0
+ARG FFMPEG_VERSION=9.1
 ARG MEDIAINFO_VERSION=26.10
 ARG DOVI_TOOL_VERSION=2.3.4
 
@@ -17,7 +17,7 @@ RUN set -eux; \
         arm64) arch=linuxarm64 ;; \
         *) echo "Unsupported TARGETARCH: ${TARGETARCH}" >&2; exit 1 ;; \
     esac; \
-    curl -fsSL "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n${FFMPEG_VERSION}-latest-${arch}-gpl-${FFMPEG_VERSION}.tar.xz" -o /tmp/ffmpeg.tar.xz; \
+    curl -fsSL "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n${FFMPEG_VERSION}-latest-${arch}-gpl-${FFMPEG_VERSION}.tar.xz" -o /tmp/ffmpeg.tar.xz; \
     mkdir -p /out; \
     tar -xJf /tmp/ffmpeg.tar.xz -C /out --strip-components=2 --wildcards '*/bin/ffprobe'; \
     /out/ffprobe -version
