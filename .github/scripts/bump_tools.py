@@ -41,7 +41,7 @@ class Tool:
 
 
 TOOLS = [
-    Tool("FFMPEG_VERSION", "FFmpeg", "BtbN/FFmpeg-Builds", r"ffmpeg-n(\d+\.\d+)-latest-linux64-gpl-\d",
+    Tool("FFMPEG_VERSION", "FFmpeg", "FFmpeg-Builds/FFmpeg-Builds", r"ffmpeg-n(\d+\.\d+)-latest-linux64-gpl-\d",
          github="assets", tag="latest", notes="https://ffmpeg.org/download.html#releases"),
     Tool("MEDIAINFO_VERSION", "MediaInfo", "MediaArea/MediaInfo", r"^(\d+\.\d+(?:\.\d+)?)$", github="release",
          notes="https://mediaarea.net/MediaInfo/ChangeLog"),
