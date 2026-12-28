@@ -2,8 +2,8 @@
 # each at a pinned version. The weekly "Tool updates" workflow bumps these ARG lines in a pull
 # request; nothing updates on its own. The Tools page shows the pins next to the newest versions.
 ARG FFMPEG_VERSION=9.1
-ARG MEDIAINFO_VERSION=26.10
-ARG DOVI_TOOL_VERSION=2.3.4
+ARG MEDIAINFO_VERSION=26.12
+ARG DOVI_TOOL_VERSION=2.3.5
 
 # Static ffprobe from BtbN (linked from ffmpeg.org), the same build Muxarr uses.
 FROM debian:13-slim AS ffprobe
